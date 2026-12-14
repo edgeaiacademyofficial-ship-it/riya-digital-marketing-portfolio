@@ -20,7 +20,7 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
   event.preventDefault();
 
   // Replace this address with your real business email before publishing.
-  const recipient = "hello@example.com";
+  const recipient = "riyaprabhkar96@gmail.com";
   const name = document.getElementById("name").value.trim();
   const email = document.getElementById("email").value.trim();
   const service = document.getElementById("service").value;
